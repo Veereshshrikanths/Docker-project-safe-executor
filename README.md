@@ -254,15 +254,7 @@ Read-only filesystem (--read-only)
 
 tmpfs-mounted /tmp with noexec
 
-# Optional but recommended
 
-Seccomp profile
-
-AppArmor profile
-
-gVisor / Kata Containers / Firecracker microVMs
-
-Dedicated VM for untrusted execution
 
 # Scaling the System
 
