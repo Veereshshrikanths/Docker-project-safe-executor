@@ -204,6 +204,7 @@ curl -X POST http://127.0.0.1:8000/run \
 Expected:
 
 "timed_out": true
+<img width="568" height="134" alt="image" src="https://github.com/user-attachments/assets/402238f7-8274-4689-a0dc-0ca3bcbfe360" />
 
 # Network Block Test
 curl -X POST http://127.0.0.1:8000/run \
@@ -212,6 +213,8 @@ curl -X POST http://127.0.0.1:8000/run \
 
 
 Expected:
+<img width="1470" height="316" alt="image" src="https://github.com/user-attachments/assets/46e7de9f-cd4a-402d-aaf5-d8072b51f4f2" />
+
 
 "stderr": "... Network is unreachable ..."
 
